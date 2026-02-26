@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korean Skin Care</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Cormorant Garamond', serif; }
+    .accent { color: #0a3d62; }
+    .bg-accent { background-color: #0a3d62; }
+    #slides::-webkit-scrollbar { display: none; }
+    #slides { -ms-overflow-style: none; scrollbar-width: none; }
+    .fade-in-up { animation: fadeInUp 0.7s ease-out both; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .stagger-1 { animation-delay: 0.15s; }
+    .stagger-2 { animation-delay: 0.3s; }
+    .stagger-3 { animation-delay: 0.45s; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 overflow-hidden" data-lang="es">
+  <!-- Toggle Idioma -->
+  <button id="langToggle" class="fixed top-4 right-4 z-50 px-3 py-1 text-sm border border-gray-300 rounded-full hover:bg-gray-50 transition" aria-label="Toggle language">EN</button>
+
+  <div id="slides" class="flex h-screen overflow-x-auto snap-x snap-mandatory scroll-smooth">
+    <!-- Slide 0: Portada -->
+    <section class="snap-start min-w-full flex flex-col items-center justify-center p-6 text-center">
+      <div class="fade-in-up">
+        <h1 class="text-4xl md:text-6xl font-semibold tracking-tight mb-2 accent">Korean Skin Care</h1>
+        <p class="text-lg md:text-xl text-gray-500 font-light" data-i18n="subtitle.portada">La filosofía del cuidado de la piel</p>
+      </div>
+      <div class="mt-12 animate-bounce">
+        <i data-lucide="arrow-down" class="w-6 h-6 text-gray-400"></i>
+      </div>
+    </section>
+
+    <!-- Slide 1: Filosofía -->
+    <section class="snap-start min-w-full flex items-center justify-center p-6">
+      <div class="container mx-auto max-w-5xl h-full flex flex-col justify-center">
+        <div class="mb-4 text-sm uppercase tracking-[0.2em] text-gray-400" data-i18n="philosophy.label">Filosofía</div>
+        <h2 class="text-3xl md:text-4xl font-semibold mb-2 accent border-b-2 border-blue-900 inline-block pb-2" data-i18n="philosophy.title">Piel sana, no perfecta</h2>
+        <p class="text-sm text-gray-400 mb-8" data-i18n="philosophy.desc">Enfoque en salud y luminosidad natural</p>
+        <div class="flex flex-col md:flex-row justify-around gap-8 text-center">
+          <div class="fade-in-up stagger-1">
+            <div class="text-xl font-semibold accent mb-2">Hidratación</div>
+            <div class="text-sm text-gray-600" data-i18n="philosophy.hydration">La base de todo. Piel bien hidratada = barrera cutánea fuerte.</div>
+          </div>
+          <div class="fade-in-up stagger-2">
+            <div class="text-xl font-semibold accent mb-2">Prevención</div>
+            <div class="text-sm text-gray-600" data-i18n="philosophy.prevention">SPF diario y antioxidantes para ralentizar el envejecimiento.</div>
+          </div>
+          <div class="fade-in-up stagger-3">
+            <div class="text-xl font-semibold accent mb-2">Suavidad</div>
+            <div class="text-sm text-gray-600" data-i18n="philosophy.gentleness">Productos low-pH, sin irritaciones. Menos es más.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: The 10-Step Routine -->
+    <section class="snap-start min-w-full flex items-center justify-center p-6">
+      <div class="container mx-auto max-w-5xl h-full flex flex-col justify-center">
+        <div class="mb-4 text-sm uppercase tracking-[0.2em] text-gray-400" data-i18n="routine.label">Rutina</div>
+        <h2 class="text-3xl md:text-4xl font-semibold mb-2 accent border-b-2 border-blue-900 inline-block pb-2" data-i18n="routine.title">Los 10 Pasos</h2>
+        <p class="text-sm text-gray-400 mb-8" data-i18n="routine.desc">Personalizable según tipo de piel y estación</p>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
+          <div class="fade-in-up stagger-1">
+            <div class="text-lg font-semibold accent">1</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step1">Desmaquillante<br>(oil-based)</div>
+          </div>
+          <div class="fade-in-up stagger-2">
+            <div class="text-lg font-semibold accent">2</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step2">Limpiador<br>(water-based)</div>
+          </div>
+          <div class="fade-in-up stagger-3">
+            <div class="text-lg font-semibold accent">3</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step3">Exfoliante<br>(2-3x/sem)</div>
+          </div>
+          <div class="fade-in-up stagger-4">
+            <div class="text-lg font-semibold accent">4</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step4">Tónico</div>
+          </div>
+          <div class="fade-in-up stagger-5">
+            <div class="text-lg font-semibold accent">5</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step5">Esencia</div>
+          </div>
+          <div class="fade-in-up stagger-6">
+            <div class="text-lg font-semibold accent">6</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step6">Ampolla<br>/Serum</div>
+          </div>
+          <div class="fade-in-up stagger-7">
+            <div class="text-lg font-semibold accent">7</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step7">Máscara<br>de ojos</div>
+          </div>
+          <div class="fade-in-up stagger-8">
+            <div class="text-lg font-semibold accent">8</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step8">Loción</div>
+          </div>
+          <div class="fade-in-up stagger-9">
+            <div class="text-lg font-semibold accent">9</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step9">Crema</div>
+          </div>
+          <div class="fade-in-up stagger-10">
+            <div class="text-lg font-semibold accent">10</div>
+            <div class="text-xs text-gray-600" data-i18n="routine.step10">SPF (día)<br>o sleeping mask</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Ingredientes Clave -->
+    <section class="snap-start min-w-full flex items-center justify-center p-6">
+      <div class="container mx-auto max-w-5xl h-full flex flex-col justify-center">
+        <div class="mb-4 text-sm uppercase tracking-[0.2em] text-gray-400" data-i18n="ingredients.label">Ingredientes</div>
+        <h2 class="text-3xl md:text-4xl font-semibold mb-2 accent border-b-2 border-blue-900 inline-block pb-2" data-i18n="ingredients.title">Potencia Natural</h2>
+        <div class="flex flex-col md:flex-row justify-around gap-6 text-center mt-6">
+          <div class="fade-in-up stagger-1">
+            <div class="text-xl font-semibold accent">Snail Mucin</div>
+            <div class="text-sm text-gray-600" data-i18n="ingredients.snail">Hidratación profunda y reparación de la barrera cutánea.</div>
+          </div>
+          <div class="fade-in-up stagger-2">
+            <div class="text-xl font-semibold accent">Centella Asiatica</div>
+            <div class="text-sm text-gray-600" data-i18n="ingredients.centella">Calma inflamación y estimula la producción de colágeno.</div>
+          </div>
+          <div class="fade-in-up stagger-3">
+            <div class="text-xl font-semibold accent">Ginseng & Hanbang</div>
+            <div class="text-sm text-gray-600" data-i18n="ingredients.ginseng">Antioxidantes que revitalizan y mejoran la elasticidad.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Conceptos Piel -->
+    <section class="snap-start min-w-full flex items-center justify-center p-6">
+      <div class="container mx-auto max-w-5xl h-full flex flex-col justify-center">
+        <div class="mb-4 text-sm uppercase tracking-[0.2em] text-gray-400" data-i18n="concepts.label">Metas</div>
+        <h2 class="text-3xl md:text-4xl font-semibold mb-2 accent border-b-2 border-blue-900 inline-block pb-2" data-i18n="concepts.title">Glass Skin & más</h2>
+        <div class="flex flex-col md:flex-row justify-around gap-8 text-center">
+          <div class="fade-in-up stagger-1">
+            <div class="text-2xl font-semibold accent mb-1">Glass Skin</div>
+            <div class="text-sm text-gray-600" data-i18n="concepts.glass">Piel impecable, luminosa y translúcida como el vidrio.</div>
+          </div>
+          <div class="fade-in-up stagger-2">
+            <div class="text-2xl font-semibold accent mb-1">Honey Skin</div>
+            <div class="text-sm text-gray-600" data-i18n="concepts.honey">Textura suave y jugosa, comoالب negra suave.</div>
+          </div>
+          <div class="fade-in-up stagger-3">
+            <div class="text-2xl font-semibold accent mb-1">Dewy Glow</div>
+            <div class="text-sm text-gray-600" data-i18n="concepts.dewy">Brillo natural y saludable, no graso.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5: Cierre -->
+    <section class="snap-start min-w-full flex flex-col items-center justify-center p-6 text-center">
+      <div class="fade-in-up">
+        <h2 class="text-2xl font-semibold mb-4 accent" data-i18n="final.title">Fin</h2>
+        <p class="text-sm text-gray-500 max-w-md" data-i18n="final.subtitle">¡Thanks Niki!</p>
+        <button onclick="scrollToSlide(0)" class="mt-8 px-5 py-2 border border-gray-300 rounded-full text-sm hover:bg-gray-50 transition" data-i18n="final.button">Volver</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Navegación -->
+  <button id="prevBtn" class="fixed left-3 top-1/2 -translate-y-1/2 p-2 rounded-full hover:bg-gray-100 transition" aria-label="Anterior">
+    <i data-lucide="chevron-left" class="w-5 h-5 text-gray-600"></i>
+  </button>
+  <button id="nextBtn" class="fixed right-3 top-1/2 -translate-y-1/2 p-2 rounded-full hover:bg-gray-100 transition" aria-label="Siguiente">
+    <i data-lucide="chevron-right" class="w-5 h-5 text-gray-600"></i>
+  </button>
+
+  <!-- Indicadores -->
+  <div id="dots" class="fixed bottom-4 left-1/2 -translate-x-1/2 flex space-x-1.5"></div>
+
+  <script>
+    lucide.createIcons();
+
+    const i18n = {
+      es: {
+        'subtitle.portada': 'La filosofía del cuidado de la piel',
+        'philosophy.label': 'Filosofía',
+        'philosophy.title': 'Piel sana, no perfecta',
+        'philosophy.desc': 'Enfoque en salud y luminosidad natural',
+        'philosophy.hydration': 'La base de todo. Piel bien hidratada = barrera cutánea fuerte.',
+        'philosophy.prevention': 'SPF diario y antioxidantes para ralentizar el envejecimiento.',
+        'philosophy.gentleness': 'Productos low-pH, sin irritaciones. Menos es más.',
+        'routine.label': 'Rutina',
+        'routine.title': 'Los 10 Pasos',
+        'routine.desc': 'Personalizable según tipo de piel y estación',
+        'routine.step1': 'Desmaquillante<br>(oil-based)',
+        'routine.step2': 'Limpiador<br>(water-based)',
+        'routine.step3': 'Exfoliante<br>(2-3x/sem)',
+        'routine.step4': 'Tónico',
+        'routine.step5': 'Esencia',
+        'routine.step6': 'Ampolla<br>/Serum',
+        'routine.step7': 'Máscara<br>de ojos',
+        'routine.step8': 'Loción',
+        'routine.step9': 'Crema',
+        'routine.step10': 'SPF (día)<br>o sleeping mask',
+        'ingredients.label': 'Ingredientes',
+        'ingredients.title': 'Potencia Natural',
+        'ingredients.snail': 'Hidratación profunda y reparación de la barrera cutánea.',
+        'ingredients.centella': 'Calma inflamación y estimula la producción de colágeno.',
+        'ingredients.ginseng': 'Antioxidantes que revitalizan y mejoran la elasticidad.',
+        'concepts.label': 'Metas',
+        'concepts.title': 'Glass Skin & más',
+        'concepts.glass': 'Piel impecable, luminosa y translúcida como el vidrio.',
+        'concepts.honey': 'Textura suave y jugosa, como مزيج العسل.',
+        'concepts.dewy': 'Brillo natural y saludable, no graso.',
+        'final.title': 'Fin',
+        'final.subtitle': '¡Thanks Niki!',
+        'final.button': 'Volver'
+      },
+      en: {
+        'subtitle.portada': 'The philosophy of skin care',
+        'philosophy.label': 'Philosophy',
+        'philosophy.title': 'Healthy skin, not perfect',
+        'philosophy.desc': 'Focus on health and natural radiance',
+        'philosophy.hydration': 'The foundation. Well-hydrated skin = strong skin barrier.',
+        'philosophy.prevention': 'Daily SPF and antioxidants to slow aging.',
+        'philosophy.gentleness': 'Low-pH products, no irritation. Less is more.',
+        'routine.label': 'Routine',
+        'routine.title': 'The 10 Steps',
+        'routine.desc': 'Customizable by skin type and season',
+        'routine.step1': 'Makeup Remover<br>(oil-based)',
+        'routine.step2': 'Cleanser<br>(water-based)',
+        'routine.step3': 'Exfoliant<br>(2-3x/week)',
+        'routine.step4': 'Toner',
+        'routine.step5': 'Essence',
+        'routine.step6': 'Ampoule<br>/Serum',
+        'routine.step7': 'Eye<br>cream/mask',
+        'routine.step8': 'Lotion',
+        'routine.step9': 'Cream',
+        'routine.step10': 'SPF (day)<br>or sleeping mask',
+        'ingredients.label': 'Ingredients',
+        'ingredients.title': 'Natural Power',
+        'ingredients.snail': 'Deep hydration and skin barrier repair.',
+        'ingredients.centella': 'Soothes inflammation and boosts collagen production.',
+        'ingredients.ginseng': 'Antioxidants that revitalize and improve elasticity.',
+        'concepts.label': 'Goals',
+        'concepts.title': 'Glass Skin & more',
+        'concepts.glass': 'Flawless, luminous, translucent skin like glass.',
+        'concepts.honey': 'Soft, juicy texture like honey blend.',
+        'concepts.dewy': 'Natural healthy glow, not greasy.',
+        'final.title': 'End',
+        'final.subtitle': 'Thanks Niki!',
+        'final.button': 'Back'
+      }
+    };
+
+    function applyLang(lang) {
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) {
+          el.innerHTML = i18n[lang][key];
+        }
+      });
+    }
+
+    const toggleBtn = document.getElementById('langToggle');
+    let currentLang = 'es';
+    toggleBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'es' ? 'en' : 'es';
+      applyLang(currentLang);
+      toggleBtn.textContent = currentLang === 'es' ? 'EN' : 'ES';
+      document.body.setAttribute('data-lang', currentLang);
+    });
+
+    const slides = document.getElementById('slides');
+    const totalSlides = slides.children.length;
+    const dotsContainer = document.getElementById('dots');
+    for (let i = 0; i < totalSlides; i++) {
+      const dot = document.createElement('button');
+      dot.className = 'w-1.5 h-1.5 rounded-full bg-gray-300 hover:bg-gray-500 transition';
+      dot.setAttribute('aria-label', `Slide ${i+1}`);
+      dot.onclick = () => scrollToSlide(i);
+      dotsContainer.appendChild(dot);
+    }
+    const dots = dotsContainer.children;
+    function updateDots() {
+      const index = Math.round(slides.scrollLeft / slides.clientWidth);
+      for (let i = 0; i < totalSlides; i++) {
+        dots[i].classList.toggle('bg-gray-700', i === index);
+        dots[i].classList.toggle('bg-gray-300', i !== index);
+      }
+    }
+    function scrollToSlide(index) {
+      slides.scrollTo({ left: index * slides.clientWidth, behavior: 'smooth' });
+    }
+    document.getElementById('prevBtn').onclick = () => scrollToSlide(Math.max(0, Math.round(slides.scrollLeft / slides.clientWidth) - 1));
+    document.getElementById('nextBtn').onclick = () => scrollToSlide(Math.min(totalSlides - 1, Math.round(slides.scrollLeft / slides.clientWidth) + 1));
+    slides.addEventListener('scroll', updateDots);
+    updateDots();
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') document.getElementById('prevBtn').click();
+      if (e.key === 'ArrowRight') document.getElementById('nextBtn').click();
+    });
+  </script>
+</body>
+</html>
